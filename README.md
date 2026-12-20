@@ -4,7 +4,7 @@ A Flask-based household electricity dashboard using the UCI Individual Household
 
 ## Live demo
 
-After deployment, replace this with your public Render URL: `https://YOUR-SERVICE.onrender.com`
+🚀 [Click here to open Smart Energy Dashboard](https://smart-energy-dashboard-mnv1.onrender.com)
 
 ## Features
 
